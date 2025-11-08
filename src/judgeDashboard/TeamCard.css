@@ -1,0 +1,130 @@
+.team-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.team-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #424242;
+  margin: 0;
+  flex: 1;
+}
+
+.category-badge {
+  background-color: #e0e0e0;
+  color: #424242;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.team-description {
+  font-size: 14px;
+  color: #757575;
+  margin: 0;
+}
+
+.current-score {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: rgba(33, 150, 243, 0.08);
+  border-radius: 10px;
+  margin-top: 12px;
+  border: 1px solid rgba(33, 150, 243, 0.2);
+}
+
+.score-label {
+  font-size: 13px;
+  color: #757575;
+  font-weight: 500;
+}
+
+.score-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2196f3;
+}
+
+.score-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(33, 150, 243, 0.15);
+}
+
+.breakdown-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.breakdown-label {
+  color: #616161;
+  font-weight: 500;
+}
+
+.breakdown-value {
+  color: #424242;
+  font-weight: 600;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.add-marks-button {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  flex: 1;
+  transition: background-color 0.2s;
+}
+
+.add-marks-button:hover {
+  background-color: #1976d2;
+}
+
+.view-ppt-button {
+  background-color: white;
+  color: #2196f3;
+  border: 2px solid #2196f3;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  flex: 1;
+  transition: all 0.2s;
+}
+
+.view-ppt-button:hover {
+  background-color: #e3f2fd;
+}
+
